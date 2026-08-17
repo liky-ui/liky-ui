@@ -50,18 +50,18 @@
 
 * **Point Cloud Compression & Voxelization**: Resolved mobile GPU VRAM overflow crashes by implementing spatial voxel downsampling (`Voxel Size = 0.03`) and outlier floaters filtering, slashing single-scene storage/memory payload by **~60%**.
 * **Dynamic LOD Scheduling**: Co-developed a mobile WebGL viewer based on **PlayCanvas**, implementing distance-aware Level-of-Detail (LOD) dynamic streaming for fluid rendering of high-fidelity 3DGS scenes on constrained devices[cite: 1].
-* **Tech**: `3DGS`, `PlayCanvas WebGL`, `Point Cloud Optimization`, `PLY Processing`[cite: 1]
+* **Tech**: `3DGS`, `PlayCanvas WebGL`, `Point Cloud Optimization`, `PLY Processing`
 </details>
 
 ---
 
 ### 🏆 Key Competitions & Milestones
 
-- 🥇 **National 1st Prize (Provincial Division)**, Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) | *Multi-UAV Coordinated Smoke Screen Optimization (GA + PSO)* (2025.09)[cite: 1]
-- 🥈 **National 2nd Prize**, China Artificial Intelligence & Robot Competition | *Cross-platform Hardware Deployment & Obstacle Navigation under ROS* (2025.08)[cite: 1]
-- 🥈 **National 2nd Prize**, Electrical Engineering Mathematical Contest in Modeling (EEMCM) | *Affine Markov Chain Population Demand & MIP Facility Siting with Gurobi* (2026.05)[cite: 1]
-- 🥈 **National 2nd Prize**, "Huazhong Cup" Mathematical Modeling Contest | *Dynamic CVRP & Entropy-TOPSIS Station Topology Optimization* (2025.05)[cite: 1]
-- 🎖️ **Honors**: WHU First-Class Scholarship (Multiple)[cite: 1], Merit Student ("三好学生")[cite: 1]
+- 🥇 **National 1st Prize (Provincial Division)**, Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) | *Multi-UAV Coordinated Smoke Screen Optimization (GA + PSO)* (2025.09)
+- 🥈 **National 2nd Prize**, China Artificial Intelligence & Robot Competition | *Cross-platform Hardware Deployment & Obstacle Navigation under ROS* (2025.08)
+- 🥈 **National 2nd Prize**, Electrical Engineering Mathematical Contest in Modeling (EEMCM) | *Affine Markov Chain Population Demand & MIP Facility Siting with Gurobi* (2026.05)
+- 🥈 **National 2nd Prize**, "Huazhong Cup" Mathematical Modeling Contest | *Dynamic CVRP & Entropy-TOPSIS Station Topology Optimization* (2025.05)
+- 🎖️ **Honors**: WHU First-Class Scholarship (Multiple)[cite: 1], Merit Student ("三好学生")
 
 ---
 
